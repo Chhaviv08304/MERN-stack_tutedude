@@ -1,60 +1,45 @@
-/* Step 3: body background color */
-body {
-  background-color: orangered;
+* {
   margin: 0;
-  padding: 20px;
-  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-/* Step 5: dark blue text for every element with class="head" */
-.head {
-  color: darkblue;
+body {
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-/* Step 6: background color for the 2nd heading (id="bglime") */
-#bglime {
-  background-color: lime;
-  display: inline-block;
+/* Box sits 25% of the screen away from left/right,
+   and 10% of the screen away from top/bottom,
+   giving a centered box that is 50vw wide and fits inside 100vh */
+.image-box {
+  width: 50vw;
+  height: 80vh;
+  margin: 10vh 25vw;
 }
 
-/* Step 7: the word "head" inside the 2nd heading is red */
-.word-head {
-  color: red;
+.image-box img {
+  width: 100%;
+  height: 65vh;
+  object-fit: cover;
+  display: block;
+  border: 0.2vh solid #333;
 }
 
-/* Step 8: plain paragraph tags (no id/class) -> white text, styled via element selector only */
-p {
-  color: white;
+.action-btn {
+  width: 100%;
+  height: 12vh;
+  margin-top: 3vh;
+  border: none;
+  background: linear-gradient(to right, #f2c94c, #6fcf3d);
+  color: #ffffff;
+  font-size: 2.4vh;
+  font-weight: 600;
+  letter-spacing: 0.1vw;
+  cursor: pointer;
 }
 
-/* Step 9: the 2nd paragraph (id="para") overrides to green text */
-#para {
-  color: green;
-}
-
-/* Step 10: the word "paragraph" inside the 2nd paragraph -> black + bigger font */
-#para span {
-  color: black;
-  font-size: 1.4em;
-}
-
-/* Step 11: style the "here" links WITHOUT inline CSS and WITHOUT any id/class,
-   using structural/descendant selectors instead */
-ul li:nth-child(1) a {
-  background-color: yellow;
-  color: black;
-}
-
-ul li:nth-child(2) a {
-  background-color: dodgerblue;
-  color: white;
-}
-
-/* Step 11: style the ordered list items without id/class, using nth-child */
-ol li:nth-child(2) {
-  color: blue;
-}
-
-ol li:nth-child(3) {
-  color: red;
+.action-btn:hover {
+  opacity: 0.9;
 }
