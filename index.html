@@ -1,195 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Laundry Wallah / Laundry Mart</title>
-<style>
-  body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f4f6f8;
-    color: #222;
-  }
-
-  header {
-    background-color: #2b6cb0;
-    color: #ffffff;
-    text-align: center;
-    padding: 25px 15px;
-  }
-
-  header h1 {
-    margin: 0;
-    font-size: 28px;
-  }
-
-  main {
-    max-width: 800px;
-    margin: 20px auto;
-    background-color: #ffffff;
-    padding: 25px 30px;
-    border: 1px solid #ddd;
-    border-radius: 6px;
-  }
-
-  section {
-    margin-bottom: 30px;
-  }
-
-  h2 {
-    color: #2b6cb0;
-    border-bottom: 2px solid #2b6cb0;
-    padding-bottom: 5px;
-  }
-
-  .laundry-image {
-    display: block;
-    max-width: 300px;
-    width: 100%;
-    height: auto;
-    margin: 15px auto;
-    border-radius: 6px;
-  }
-
-  ul {
-    line-height: 1.8;
-  }
-
-  table {
-    border-collapse: collapse;
-    width: 100%;
-    margin-top: 10px;
-  }
-
-  table, th, td {
-    border: 1px solid #333;
-  }
-
-  th, td {
-    padding: 10px;
-    text-align: left;
-  }
-
-  th {
-    background-color: #2b6cb0;
-    color: #ffffff;
-  }
-
-  form label {
-    display: block;
-    margin-top: 10px;
-    font-weight: bold;
-  }
-
-  form input[type="text"],
-  form input[type="email"],
-  form input[type="tel"] {
-    width: 100%;
-    padding: 8px;
-    margin-top: 5px;
-    box-sizing: border-box;
-    border: 1px solid #ccc;
-    border-radius: 4px;
-  }
-
-  form button {
-    margin-top: 15px;
-    padding: 10px 20px;
-    background-color: #2b6cb0;
-    color: #fff;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-    font-size: 15px;
-  }
-
-  form button:hover {
-    background-color: #1e4e80;
-  }
-
-  footer {
-    text-align: center;
-    background-color: #2b6cb0;
-    color: #ffffff;
-    padding: 15px;
-    margin-top: 30px;
-  }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TD2 - CSS Selectors</title>
+  <!-- Step 2: Connect style.css to index.html -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <header>
-    <h1>Welcome to Laundry Wallah / Laundry Mart</h1>
-  </header>
+  <!-- Step 4: 3 different heading tags, all with class="head" -->
+  <!-- Step 5: dark blue text applied to all .head elements -->
+  <h1 class="head">This is a h1 heading with head as a class.</h1>
 
-  <main>
+  <!-- Step 6: background color on the 2nd heading via id="bglime" -->
+  <!-- Step 7: the word "head" inside this heading is red -->
+  <h2 class="head" id="bglime">
+    This is a h2 heading with "<span class="word-head">head</span>" as a class and "bglime" as an id.
+  </h2>
 
-    <section id="about">
-      <h2>About Us</h2>
-      <p>
-        Welcome to Laundry Wallah / Laundry Mart, your one-stop solution for all your laundry needs.
-        Our dedicated team ensures top-notch service, providing a hassle-free and efficient laundry
-        experience. With a focus on quality and customer satisfaction, we take care of your garments
-        as if they were our own. Whether it's everyday clothes or delicate fabrics, we handle every
-        item with expert care. Our modern equipment and eco-friendly detergents guarantee clean,
-        fresh, and long-lasting results. Choose us for a reliable and convenient laundry service you
-        can trust.
-      </p>
-      <img class="laundry-image" src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=600&q=80" alt="Laundry washing machine with clothes">
-    </section>
+  <h3 class="head">This is a h3 heading with head as a class.</h3>
 
-    <section id="services">
-      <h2>Our Services</h2>
-      <ul>
-        <li>Washing and Drying</li>
-        <li>Ironing and Folding</li>
-        <li>Dry Cleaning</li>
-        <li>Stain Removal</li>
-        <li>Express Services</li>
-        <li>Special Garment Care</li>
-        <li>And more...</li>
-      </ul>
-    </section>
+  <!-- Step 8: 3 paragraphs, no id/class, styled only via the "p" element selector (white text) -->
+  <p>This is a p paragraph tag without any id or class styled using "p" element selector</p>
 
-    <section id="price-list">
-      <h2>Price List</h2>
-      <table>
-        <tr>
-          <th>Service</th>
-          <th>Price</th>
-        </tr>
-        <tr>
-          <td>Washing and Drying</td>
-          <td>Rs 10.00</td>
-        </tr>
-        <tr>
-          <td>Ironing and Folding</td>
-          <td>Rs 5.00</td>
-        </tr>
-      </table>
-    </section>
+  <!-- Step 9: 2nd paragraph gets id="para" -> green text -->
+  <!-- Step 10: the word "paragraph" inside it is black + larger font-size -->
+  <p id="para">This is a p <span>paragraph</span> tag with para as an id</p>
 
-    <section id="book-now">
-      <h2>Book Now</h2>
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required>
+  <p>This is a p paragraph tag without any id or class styled using "p" element selector</p>
 
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required>
+  <!-- Step 11: two lists, "here" text styled without inline CSS and without id/class -->
+  <ul>
+    <li>Click <a href="https://upskill.tutedude.com" target="_blank">here</a> to go to UpskillMafia</li>
+    <li>Click <a href="https://www.google.com" target="_blank">here</a> to go to Google</li>
+  </ul>
 
-      <label for="phone">Phone</label>
-      <input type="tel" id="phone" name="phone" required>
-
-      <button type="submit">Submit</button>
-    </section>
-
-  </main>
-
-  <footer>
-    <p>Contact us at: info@laundrymart.com</p>
-  </footer>
+  <ol>
+    <li>This is li tag without any id or class</li>
+    <li>This is li tag without any id or class and is in blue colour</li>
+    <li>This is li tag without any id or class and is in red colour</li>
+    <li>This is li tag without any id or class</li>
+    <li>This is li tag without any id or class</li>
+  </ol>
 
 </body>
 </html>
