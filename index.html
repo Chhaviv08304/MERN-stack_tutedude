@@ -1,17 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CSS Task - Units, Box Model, Fonts</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suds & Co. — Laundry, Handled</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="image-box">
-    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1000&q=80" alt="Mountain lake reflection">
-    <button class="action-btn">Click Me</button>
-  </div>
+  <nav class="navbar">
+    <div class="nav-logo">Suds<span>&amp;Co.</span></div>
+    <div class="nav-links">
+      <a href="#" class="nav-link active">Home</a>
+      <a href="#" class="nav-link">Services</a>
+      <a href="#" class="nav-link">About Us</a>
+      <a href="#" class="nav-link">Contact Us</a>
+    </div>
+    <div class="nav-user">
+      <span class="nav-avatar">CV</span>
+      <span class="nav-username">Chhavi</span>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-left">
+      <p class="eyebrow">Pickup · Wash · Deliver</p>
+      <h1 class="hero-heading">Your laundry,<br>someone else's<br><em>problem now.</em></h1>
+      <p class="hero-desc">
+        Schedule a pickup in under a minute. We wash, dry, fold and press
+        with care, then drop it back at your door within 24 hours —
+        no sorting, no softener math, no soggy Sundays.
+      </p>
+      <button class="cta-button">
+        Book a Service Today
+        <span class="cta-bubble" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <div class="hero-right">
+      <div class="bubble-frame">
+        <svg class="laundry-illustration" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a washing machine surrounded by soap bubbles">
+          <circle cx="240" cy="240" r="220" fill="#EAF6F6"/>
+          <rect x="90" y="120" width="300" height="260" rx="28" fill="#FFFFFF" stroke="#16324A" stroke-width="6"/>
+          <rect x="90" y="120" width="300" height="46" rx="10" fill="#16324A"/>
+          <circle cx="118" cy="143" r="7" fill="#FF6B4A"/>
+          <circle cx="142" cy="143" r="7" fill="#2F8F86"/>
+          <circle cx="166" cy="143" r="7" fill="#F3C969"/>
+          <circle cx="240" cy="280" r="92" fill="#DCEEF6" stroke="#16324A" stroke-width="6"/>
+          <circle cx="240" cy="280" r="66" fill="#FFFFFF" stroke="#16324A" stroke-width="4"/>
+          <path d="M195 260 Q240 310 285 260" stroke="#2F8F86" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <path d="M200 300 Q240 260 280 300" stroke="#FF6B4A" stroke-width="5" fill="none" stroke-linecap="round"/>
+          <circle cx="122" cy="150" r="6" fill="#16324A" opacity="0"/>
+          <rect x="330" y="150" width="34" height="16" rx="8" fill="#EAF6F6" stroke="#16324A" stroke-width="3"/>
+          <circle class="drift drift-a" cx="80" cy="90" r="14" fill="#DCEEF6" stroke="#2F8F86" stroke-width="3"/>
+          <circle class="drift drift-b" cx="410" cy="120" r="20" fill="#FFFFFF" stroke="#FF6B4A" stroke-width="3"/>
+          <circle class="drift drift-c" cx="60" cy="360" r="16" fill="#FFFFFF" stroke="#F3C969" stroke-width="3"/>
+          <circle class="drift drift-d" cx="420" cy="330" r="11" fill="#EAF6F6" stroke="#16324A" stroke-width="2.5"/>
+        </svg>
+      </div>
+    </div>
+  </section>
 
 </body>
 </html>

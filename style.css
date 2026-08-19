@@ -1,45 +1,287 @@
+/* ---------- Reset & tokens ---------- */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-body {
-  width: 100vw;
-  height: 100vh;
-  font-family: 'Segoe UI', Arial, sans-serif;
+:root {
+  --foam: #FBFDFE;
+  --soap-blue: #DCEEF6;
+  --navy: #16324A;
+  --coral: #FF6B4A;
+  --teal: #2F8F86;
+  --gold: #F3C969;
+  --nav-height: 9vh;
 }
 
-/* Box sits 25% of the screen away from left/right,
-   and 10% of the screen away from top/bottom,
-   giving a centered box that is 50vw wide and fits inside 100vh */
-.image-box {
-  width: 50vw;
-  height: 80vh;
-  margin: 10vh 25vw;
+html, body {
+  height: 100%;
+  overflow: hidden; /* whole experience fits the viewport, no scroll */
+  font-family: 'Inter', sans-serif;
+  color: var(--navy);
+  background: var(--foam);
 }
 
-.image-box img {
-  width: 100%;
-  height: 65vh;
-  object-fit: cover;
+/* ---------- Navbar (display: inline / inline-block only — no flex) ---------- */
+.navbar {
   display: block;
-  border: 0.2vh solid #333;
+  height: var(--nav-height);
+  min-height: 64px;
+  padding: 0 4vw;
+  background: var(--foam);
+  border-bottom: 1px solid rgba(22, 50, 74, 0.08);
+  white-space: nowrap;
+  line-height: var(--nav-height);
 }
 
-.action-btn {
-  width: 100%;
-  height: 12vh;
-  margin-top: 3vh;
-  border: none;
-  background: linear-gradient(to right, #f2c94c, #6fcf3d);
-  color: #ffffff;
-  font-size: 2.4vh;
+.nav-logo,
+.nav-links,
+.nav-user {
+  display: inline-block;
+  vertical-align: middle;
+  line-height: normal;
+}
+
+.nav-logo {
+  width: 20%;
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  font-size: clamp(1.1rem, 1.6vw, 1.5rem);
+  letter-spacing: -0.01em;
+}
+
+.nav-logo span {
+  color: var(--coral);
+}
+
+.nav-links {
+  width: 55%;
+  text-align: center;
+}
+
+.nav-link {
+  display: inline-block;
+  margin: 0 1.4vw;
+  text-decoration: none;
+  color: var(--navy);
+  font-size: 0.95rem;
+  font-weight: 500;
+  opacity: 0.7;
+  position: relative;
+  padding-bottom: 4px;
+  transition: opacity 0.2s ease;
+}
+
+.nav-link:hover {
+  opacity: 1;
+}
+
+.nav-link.active {
+  opacity: 1;
+}
+
+.nav-link.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--coral);
+  border-radius: 2px;
+}
+
+.nav-user {
+  width: 24%;
+  text-align: right;
+}
+
+.nav-avatar {
+  display: inline-block;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--teal);
+  color: #fff;
+  text-align: center;
+  line-height: 30px;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.1vw;
-  cursor: pointer;
+  margin-right: 0.6vw;
+  vertical-align: middle;
 }
 
-.action-btn:hover {
-  opacity: 0.9;
+.nav-username {
+  font-weight: 600;
+  font-size: 0.95rem;
+  vertical-align: middle;
+}
+
+/* ---------- Hero (fits remaining viewport exactly, no scroll) ---------- */
+.hero {
+  height: calc(100vh - var(--nav-height));
+  min-height: calc(100vh - 64px);
+  display: block;
+  padding: 0 5vw;
+  background:
+    radial-gradient(circle at 85% 20%, var(--soap-blue) 0%, transparent 55%),
+    var(--foam);
+}
+
+.hero-left,
+.hero-right {
+  display: inline-block;
+  vertical-align: middle;
+  height: 100%;
+}
+
+.hero-left {
+  width: 52%;
+  padding-top: 2vh;
+}
+
+.hero-right {
+  width: 46%;
+  text-align: center;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--teal);
+  margin-bottom: 1.4vh;
+}
+
+.hero-heading {
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  margin-bottom: 2.2vh;
+}
+
+.hero-heading em {
+  font-style: italic;
+  font-weight: 500;
+  color: var(--coral);
+}
+
+.hero-desc {
+  max-width: 34vw;
+  font-size: clamp(0.95rem, 1.1vw, 1.05rem);
+  line-height: 1.6;
+  color: rgba(22, 50, 74, 0.75);
+  margin-bottom: 3.2vh;
+}
+
+.cta-button {
+  position: relative;
+  display: inline-block;
+  font-family: 'Inter', sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #fff;
+  background: var(--coral);
+  border: none;
+  border-radius: 999px;
+  padding: 1.1rem 2.4rem;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 10px 24px rgba(255, 107, 74, 0.28);
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255, 107, 74, 0.36);
+}
+
+.cta-bubble {
+  position: absolute;
+  top: -40%;
+  left: -10%;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- Signature illustration ---------- */
+.bubble-frame {
+  display: inline-block;
+  width: min(30vw, 60vh);
+  height: min(30vw, 60vh);
+  margin-top: 2vh;
+}
+
+.laundry-illustration {
+  width: 100%;
+  height: 100%;
+}
+
+.drift {
+  animation: float 6s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.drift-a { animation-duration: 7s; }
+.drift-b { animation-duration: 5.5s; animation-delay: 0.4s; }
+.drift-c { animation-duration: 6.5s; animation-delay: 0.9s; }
+.drift-d { animation-duration: 5s; animation-delay: 0.2s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-14px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drift {
+    animation: none;
+  }
+  .cta-button {
+    transition: none;
+  }
+}
+
+/* ---------- Responsive fallback (spec targets desktop viewport) ---------- */
+@media (max-width: 860px) {
+  html, body {
+    overflow: auto;
+  }
+  .navbar {
+    white-space: normal;
+    height: auto;
+    line-height: normal;
+    padding: 1.2rem 5vw;
+  }
+  .nav-logo, .nav-links, .nav-user {
+    display: block;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 0.6rem;
+  }
+  .nav-user {
+    text-align: left;
+  }
+  .hero {
+    height: auto;
+    padding: 4vh 6vw 6vh;
+  }
+  .hero-left, .hero-right {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hero-desc {
+    max-width: 100%;
+  }
+  .bubble-frame {
+    width: 70vw;
+    height: 70vw;
+    margin: 4vh auto 0;
+  }
 }
